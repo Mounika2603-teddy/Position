@@ -1,0 +1,36 @@
+.shape{
+    width: 500px;
+    height: 500px;
+    border: 5px solid rgb(50, 22, 238);
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 20px;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    font-weight: bold;
+    color: rgb(239, 229, 38);
+    background: rgba(168, 26, 179, 0.5);
+    backdrop-filter: blur(8px);
+    transform: translateX(100%);
+    transition: transform 1s linear;
+}
+
+.shape:hover > .text{
+    transform: translateX(0);
+}
